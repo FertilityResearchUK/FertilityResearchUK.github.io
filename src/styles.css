@@ -479,6 +479,23 @@ p:last-child { margin-bottom: 0; }
   flex-wrap: wrap;
   gap: 0.75rem;
   justify-content: center;
+  align-items: center;
+}
+.hero-actions__note {
+  flex-basis: 100%;
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted, #57534e);
+}
+.hero-actions__note a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.hero-actions__note a:hover,
+.hero-actions__note a:focus-visible {
+  color: var(--primary-dark, var(--primary));
 }
 
 @keyframes hero-fade-up {

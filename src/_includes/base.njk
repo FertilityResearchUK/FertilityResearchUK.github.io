@@ -45,10 +45,24 @@
     "email": "{{ site.contactEmail }}",
     "foundingDate": "2026",
     "areaServed": "United Kingdom",
+    "identifier": {
+      "@type": "PropertyValue",
+      "name": "Charity Commission for England and Wales registration number",
+      "value": "{{ site.charityNumber }}"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4th Floor, Silverstream House, 45 Fitzroy Street, Fitzrovia",
+      "addressLocality": "London",
+      "postalCode": "W1T 6EB",
+      "addressCountry": "GB"
+    },
     "sameAs": [
       "{{ site.social.twitter }}",
       "{{ site.social.linkedin }}",
-      "{{ site.social.facebook }}"
+      "{{ site.social.facebook }}",
+      "{{ site.social.instagram }}",
+      "{{ site.charityRegisterUrl }}"
     ]
   }
   </script>

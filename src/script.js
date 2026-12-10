@@ -57,6 +57,8 @@
   const successMsg = document.getElementById('form-success');
 
   if (form && successMsg) {
+    const contactPaths = document.getElementById('contact-paths');
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
@@ -82,6 +84,9 @@
         .then(function (result) {
           if (result.ok) {
             form.style.display = 'none';
+            if (contactPaths) {
+              contactPaths.style.display = 'none';
+            }
             successMsg.classList.add('show');
           } else {
             var msg = (result.data && result.data.error)

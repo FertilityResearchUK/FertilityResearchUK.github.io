@@ -8,7 +8,7 @@ permalink: /
 hero_title: Fertility Research UK
 hero_tagline: ""
 hero_lead: >
-  We are a new UK-based charity dedicated to funding and
+  We are a registered UK charity dedicated to funding and
   championing fertility and reproductive health research. We work with
   researchers, clinicians, patients and supporters to accelerate
   discoveries—and turn evidence into better, fairer fertility care.
