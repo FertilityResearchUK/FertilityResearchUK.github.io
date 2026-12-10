@@ -2,7 +2,9 @@ module.exports = {
   year: new Date().getFullYear(),
   url: "https://fertilityresearchuk.org",
   name: "Fertility Research UK",
-  charityNumber: "[Pending registration]",
+  charityNumber: "1220902",
+  charityRegisterUrl:
+    "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5286007",
   registeredAddress:
     "4th Floor, Silverstream House, 45 Fitzroy Street, Fitzrovia, London, W1T 6EB",
   addressLines: [

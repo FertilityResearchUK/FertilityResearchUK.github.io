@@ -10,7 +10,10 @@
             {{ line }}{% if not loop.last %}<br>{% endif %}
             {% endfor %}
           </address>
-          <p class="mt-2" style="font-size:0.8rem; color:rgba(255,255,255,0.45);">Charity registration number: {{ site.charityNumber }}</p>
+          <p class="footer-registration mt-2">
+            {{ site.name }} is a registered charity in England and Wales
+            (<a href="{{ site.charityRegisterUrl }}">charity number {{ site.charityNumber }}</a>).
+          </p>
         </div>
         <div>
           <h4>Pages</h4>

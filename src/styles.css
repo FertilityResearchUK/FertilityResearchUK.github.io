@@ -1586,6 +1586,10 @@ details[open] .person-card__chev::after {
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.82);
 }
+.footer-registration a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.1);
   padding-top: 1.5rem;

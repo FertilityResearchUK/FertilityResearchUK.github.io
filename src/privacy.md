@@ -12,9 +12,9 @@ permalink: /privacy/
 
     <h2>Who we are</h2>
     <p>
-      Fertility Research UK is a UK-based charity dedicated to funding and
-      championing fertility and reproductive health research. Our registered
-      charity number is <strong>[pending registration]</strong>.
+      {{ site.name }} is a registered charity in England and Wales
+      (<a href="{{ site.charityRegisterUrl }}">charity number {{ site.charityNumber }}</a>).
+      We fund and champion fertility and reproductive health research.
     </p>
 
     <h2>What data we collect</h2>
