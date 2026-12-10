@@ -122,6 +122,17 @@ layout: base.njk
           <p>For governance, partnerships, volunteering, research enquiries or general questions.</p>
         </div>
 
+        <div class="contact-paths" role="group" aria-label="How would you like to get in touch?">
+          <a href="/join/" class="contact-path contact-path--secondary">
+            <span class="contact-path__title">Join the mailing list</span>
+            <span class="contact-path__desc">Just want news and updates? Sign up here instead.</span>
+          </a>
+          <div class="contact-path contact-path--current" aria-current="true">
+            <span class="contact-path__title">Send a message</span>
+            <span class="contact-path__desc">Have a question or want to collaborate? Use the form below.</span>
+          </div>
+        </div>
+
         <form id="contact-form" action="https://formspree.io/f/xwvaebjy" method="POST">
           <input type="hidden" name="_subject" value="Fertility Research UK — website contact form">
           <div class="form-group">
@@ -154,6 +165,10 @@ layout: base.njk
 
         <div id="form-success" class="form-success mt-3">
           <p><strong>Thank you!</strong> Your message has been sent. We'll be in touch soon.</p>
+          <p class="form-success__next mt-2">
+            Want FRUK news and updates too?
+            <a href="/join/">Join our mailing list</a>.
+          </p>
         </div>
       </div>
     </section>
